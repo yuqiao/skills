@@ -1,6 +1,6 @@
 # Skills
 
-这里维护我日常在 Codex、Claude Code 等助手中使用的 Agent Skills，也分享实践中形成的工作流和判断方法。
+这里维护我日常在 Codex、Pi 和 Claude Code 等助手中使用的 Agent Skills，也分享实践中形成的工作流和判断方法。
 
 每个技能放在 `skills/<name>/` 下，可独立安装，也可以直接阅读 `SKILL.md` 了解它适合解决什么问题、怎么做。
 
@@ -9,6 +9,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [draft-commit-message](skills/draft-commit-message/SKILL.md) | 根据 Git 暂存区和仓库约定起草提交说明。 |
+| [herdr-side-agent](skills/herdr-side-agent/SKILL.md) | 在 Herdr 分屏派单、收回结果并按需回收助手；使用已安装的 `hc` 和 `herdr-app`。 |
 
 ## 安装
 
@@ -27,6 +28,13 @@ npx skills@latest add yuqiao/skills --skill draft-commit-message --agent codex
 安装到 Claude Code 时使用 `--agent claude-code`。加上 `--global` 可安装到用户级目录。测试本地修改时，将 `yuqiao/skills` 换成这个仓库的本地路径。
 
 安装后，可在目标项目里输入「使用 `draft-commit-message`，根据暂存变更帮我起草提交说明」。
+
+本机同时用 Codex CLI 和 Pi 维护技能时，在本仓库根目录执行一次下面的命令。两个 CLI 共用这一个用户级入口，之后直接编辑仓库里的文件即可。
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+ln -s "$PWD/skills/herdr-side-agent" "$HOME/.agents/skills/"
+```
 
 ## 新增技能
 
