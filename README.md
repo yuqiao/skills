@@ -9,7 +9,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [draft-commit-message](skills/draft-commit-message/SKILL.md) | 根据 Git 暂存区和仓库约定起草提交说明。 |
-| [herdr-side-agent](skills/herdr-side-agent/SKILL.md) | 在 Herdr 分屏派单、收回结果并按需回收助手；使用已安装的 `hc` 和 `herdr-app`。 |
+| [herdr-side-agent](skills/herdr-side-agent/SKILL.md) | 在 Herdr 桌面版或 TUI 分屏派单、收回结果并按需回收助手。桌面版用 `hc` 和 `herdr-app`，TUI 用 `herdr`。 |
 
 ## 安装
 
